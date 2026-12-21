@@ -35,5 +35,12 @@
     "url": "https://github.com/rootcoder007/rkanary",
     "branch": "main",
     "description": "rkanary: semantic code analysis and taint tracking for R and the languages around it; vendored tree-sitter grammars, CWE-mapped findings, plain text, SARIF 2.1.0, GitLab SAST or JSON output, no runtime dependency outside base R."
+  },
+  {
+    "package": "pacwiz",
+    "url": "https://github.com/rootcoder007/pacwiz",
+    "subdir": "r",
+    "branch": "main",
+    "description": "pacwiz: AI package manager and research agent for R. Installs and updates across 24 package managers, runs research questions in a replayable lab, and tracks the git clones and GitHub installs no manager sees."
   }
 ]
