@@ -2,32 +2,32 @@
   {
     "package": "rmorie",
     "url": "https://github.com/rootcoder007/rmorie",
-    "branch": "*release",
+    "branch": "main",
     "description": "rmorie: R-only lite version of MORIE. CRAN+rOpenSci focused; strict-business carve with no Python dependencies, slim inst/extdata, security-hardened CI."
   },
   {
     "package": "rmoriedata",
     "url": "https://github.com/rootcoder007/rmoriedata",
-    "branch": "*release",
+    "branch": "main",
     "description": "rmoriedata: Bundled open-data fixtures for rmorie. Data-only companion package; no exported functions."
   },
   {
     "package": "rmoriebricklayer",
     "url": "https://github.com/rootcoder007/rmorie-bricklayer",
-    "branch": "*release",
+    "branch": "main",
     "description": "rmoriebricklayer: Reproducible data bundles with CKAN resolution, SHA256 + Wayback provenance, schema validation, and synthetic fallback."
   },
   {
     "package": "noqtis",
     "url": "https://github.com/rootcoder007/noqtis",
     "subdir": "bindings/r",
-    "branch": "*release",
-    "description": "noqtis: post-quantum signatures (ML-DSA, SLH-DSA), ML-KEM and HQC, SHA-2/SHA-3 and sealed file capsules, from the NOQTIS C11 library; the R binding in bindings/r, built from the latest release tag."
+    "branch": "main",
+    "description": "noqtis: post-quantum signatures (ML-DSA, SLH-DSA), ML-KEM and HQC, SHA-2/SHA-3 and sealed file capsules, from the NOQTIS C11 library; the R binding in bindings/r, built from main."
   },
   {
     "package": "crimlab",
     "url": "https://github.com/rootcoder007/crimlab",
-    "branch": "*release",
+    "branch": "main",
     "description": "crimlab: statistical methods for courts, corrections, policing, forensics and sociolegal research, computed in a compiled C++17 core."
   },
   {
