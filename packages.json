@@ -34,6 +34,6 @@
     "package": "rkanary",
     "url": "https://github.com/rootcoder007/rkanary",
     "branch": "main",
-    "description": "rkanary: semantic code analysis and taint tracking for R and the languages around it; vendored tree-sitter grammars, CWE-mapped findings, plain text, SARIF 2.1.0, GitLab SAST or JSON output, no runtime dependency outside base R. Built from main until 0.0.1 is published."
+    "description": "rkanary: semantic code analysis and taint tracking for R and the languages around it; vendored tree-sitter grammars, CWE-mapped findings, plain text, SARIF 2.1.0, GitLab SAST or JSON output, no runtime dependency outside base R."
   }
 ]
